@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run format:*)",
+      "Bash(node:*)",
+      "Bash(rm:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npx tsx:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(pnpm run dev:*)",
+      "Bash(pnpm update:*)",
+      "Bash(NODE_ENV=development pnpm run dev)",
+      "Bash(pnpm run:*)",
+      "Bash(pnpm add:*)"
+    ],
+    "deny": []
+  }
+}
