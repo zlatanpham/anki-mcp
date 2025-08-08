@@ -61,10 +61,8 @@ Add this to your MCP client settings:
       "command": "npx",
       "args": ["-y", "@x-mcp/anki@latest"],
       "env": {
-        "ANKI_BASE_URL": "http://localhost:3000/api/v1",  // Anki API base URL
-        "ANKI_API_KEY": "ank_YOUR_API_KEY_HERE",          // Your Anki API key
-        "API_URL": "",  // Optional: URL to fetch additional tools
-        "API_KEY": ""   // Optional: API key for authentication
+        "ANKI_BASE_URL": "http://localhost:3000", // Anki API base URL
+        "ANKI_API_KEY": "ank_YOUR_API_KEY_HERE" // Your Anki API key
       }
     }
   }
